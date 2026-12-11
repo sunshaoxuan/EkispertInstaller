@@ -1,0 +1,70 @@
+{
+  "DPI": 96,
+  "WindowWidth": 492,
+  "WindowHeight": 380,
+  "Buttons": [
+    {
+      "label": "Linux のみ導入",
+      "x": 25,
+      "y": 97,
+      "width": 442,
+      "height": 44,
+      "ink": [
+        178,
+        16,
+        264,
+        26
+      ],
+      "margins": [
+        175,
+        13,
+        174,
+        14
+      ],
+      "horizontalCenterError": 0.5,
+      "verticalCenterError": 0.5
+    },
+    {
+      "label": "完全導入",
+      "x": 25,
+      "y": 203,
+      "width": 442,
+      "height": 44,
+      "ink": [
+        196,
+        16,
+        244,
+        26
+      ],
+      "margins": [
+        193,
+        13,
+        194,
+        14
+      ],
+      "horizontalCenterError": 0.5,
+      "verticalCenterError": 0.5
+    },
+    {
+      "label": "キャンセル",
+      "x": 355,
+      "y": 311,
+      "width": 112,
+      "height": 44,
+      "ink": [
+        31,
+        17,
+        79,
+        26
+      ],
+      "margins": [
+        28,
+        14,
+        29,
+        14
+      ],
+      "horizontalCenterError": 0.5,
+      "verticalCenterError": 0
+    }
+  ]
+}

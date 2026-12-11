@@ -1,0 +1,18 @@
+[Unit]
+Description=駅すぱあと更新画面 HTTPS 入口
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/perl /opt/ekispert-auto-upgrade/web/ekispert-tls-proxy.pl --listen-port 443 --certificate /opt/ekispert-auto-upgrade/web/certs/server.crt --private-key /opt/ekispert-auto-upgrade/web/certs/server.key --handler /opt/ekispert-auto-upgrade/web/web-handler.sh
+Restart=on-failure
+RestartSec=3
+User=root
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectHome=true
+ReadWritePaths=/opt/ekispert-auto-upgrade
+
+[Install]
+WantedBy=multi-user.target

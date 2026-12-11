@@ -1,0 +1,23 @@
+{
+  "モード": "Web",
+  "基本フォルダー": "C:\\EkispertAutoUpgrade",
+  "監視フォルダー": "C:\\EkispertAutoUpgrade\\updatepack",
+  "Linuxホスト": "",
+  "Sshポート": 22,
+  "Ssh利用者": "",
+  "秘密鍵パス": "",
+  "ホスト鍵指紋": "",
+  "Windows送信時刻": "02:00",
+  "実行時刻": "03:00",
+  "Webポート": 443,
+  "Apiポート": "",
+  "Web公開ホスト": "",
+  "Web公開ポート": 443,
+  "Web証明書を信頼済みに登録": true,
+  "Web自動インストールを非表示": true,
+  "Webアップロード欄を初期表示": true,
+  "リモート受信フォルダー": "/opt/ekispert-auto-upgrade/inbox",
+  "リモート一時送信フォルダー": "/tmp/ekispert-auto-upgrade-upload",
+  "Windowsタスク名": "EkispertAutoUpgrade-Upload",
+  "上書き設定": false
+}

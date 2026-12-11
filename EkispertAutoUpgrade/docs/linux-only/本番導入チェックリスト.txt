@@ -1,0 +1,8 @@
+駅すぱあと Linux 版 1.0.31 本番導入確認
+
+1. 配布アーカイブの SHA256 を確認した。
+2. 対象 Linux、公開 DNS 名または IPv4、TCP 443 の利用状況を確認した。
+3. Linux 上で導入完了とデータバージョンを確認した。
+4. ブラウザーで CA とサイト名を検証し、管理者としてログインできた。
+5. eeed.service、ekispert-tls-proxy.service、ekispert-auto-update.timer の有効化を確認した。
+6. 管理画面の東京から新宿の経路探索と更新履歴を確認した。

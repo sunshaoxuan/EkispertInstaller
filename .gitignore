@@ -1,0 +1,13 @@
+﻿# vendor packages, third-party binaries, build outputs, runtime logs
+*.zip
+*.tar.gz
+*.tgz
+*.dll
+*.exe
+*.nupkg
+*.log
+bin/
+obj/
+node_modules/
+.codex/
+release/_history/
